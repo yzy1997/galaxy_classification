@@ -1,0 +1,1 @@
+/work/yang/jwst-lens-simulate/ml-quick_20251208_123521_date_20251208_123545/npy/cosmos_lens_000358.npy

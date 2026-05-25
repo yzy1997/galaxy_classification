@@ -1,0 +1,9 @@
+geometry_score: 0.671895121106658
+geometry_penalty: 1.0
+central_overlap: 0.0
+total_mask_area_ratio: 0.02288818359375
+n_components: 2.0
+best_tangent_score: 0.13148161478774686
+best_elongation: 4.7944024836522265
+best_distance_ratio: 0.18540575678330834
+best_compactness: 0.27450980392156865
